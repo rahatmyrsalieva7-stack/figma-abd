@@ -1,0 +1,121 @@
+.warpper {
+    width: 1440px;
+    margin: 0 auto;
+}
+header {
+   display: flex;
+   align-items: center;
+   justify-content: space-around;  
+   height: 60px;
+}
+header ul {
+      display: flex;
+   align-items: center;
+   justify-content: space-around; 
+   gap: 20px;
+   list-style: none;
+   font-size: 18px;
+   font-weight: 600;
+}
+header li:hover {
+background-color: #2E2BE3AD;
+border-radius: 50px;
+color: white;
+padding: 10px;
+transition: 1s;
+}
+header button {
+    width: 191px;
+    height: 65px;
+    background-color: blue;
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    border-radius: 218px;
+}
+
+.banner {
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.banner img {
+    width: 890px;
+    height: 543px;
+}
+.text h1 {
+    font-size: 64px;
+    font-weight: 800;
+}
+.text p {
+    font-size: 20px;
+    font-weight: 500;
+}
+.text input {
+    border: none;
+}
+.text input {
+    border: none;
+    outline: none;
+}
+.text button {
+    background-color: blue;
+    width: 118px;
+    height: 39px;
+    color: white;
+    border-radius: 50px;
+    border: none;
+}
+.t button {
+    width: 207px;
+    height: 55px;
+    top: 1882px;
+    left: 337px;
+    border-radius: 96px;
+    background-color: #FF7426;
+    color: white;
+}
+.t img {
+    width: 490px;
+    height: 457px;
+    top: 1452px;
+    left: 195px;
+}
+.p-text {
+display: flex;
+}
+@media (max-width: 768px) {
+
+    .text {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .text img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    input {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .card button,
+    button {
+        width: 100%;
+        max-width: 280px;
+        height: 45px;
+    }
+
+}
